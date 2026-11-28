@@ -56,19 +56,20 @@ struct InformationView: View {
             .navigationTitle("Ashcott Beer Fest")
             .toolbar {
                 ToolbarItem(placement: .primaryAction) {
+                    Button("Camping" , systemImage: "tent.2") {
+                        showCamping.toggle()
+                    }
+                }
+
+                ToolbarItem(placement: .primaryAction) {
                     Button("Contact", systemImage: "person.fill") {
                         showContacts.toggle()
                     }
                 }
+
                 ToolbarItem(placement: .primaryAction) {
                     Button("Map", systemImage: "map") {
                         showMap.toggle()
-                    }
-                }
-
-                ToolbarItem(placement: .topBarLeading) {
-                    Button("Camping" , systemImage: "tent.2") {
-                        showCamping.toggle()
                     }
                 }
             }

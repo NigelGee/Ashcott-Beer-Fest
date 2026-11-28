@@ -153,13 +153,13 @@ struct DrinksView: View {
             .scrollBounceBehavior(.basedOnSize)
             .navigationTitle("Ales and Cider")
             .toolbar {
-                ToolbarItem(placement: .topBarLeading) {
+                ToolbarItem(placement: .primaryAction) {
                     Button("Entertainment", systemImage: "music.quarternote.3") {
                         showMusic.toggle()
                     }
                 }
 
-                ToolbarItem(placement: .topBarTrailing) {
+                ToolbarItem(placement: .primaryAction) {
                     Button("Food", systemImage: "fork.knife") {
                         showFood.toggle()
                     }
